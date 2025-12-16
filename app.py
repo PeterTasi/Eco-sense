@@ -93,7 +93,7 @@ with st.sidebar:
     st.markdown("### 🔌 TARGET APPLIANCE")
     appliance_type = st.radio(
         "",
-        ('Heating Element (Resistive)', 'Motor/Fan (Inductive)', 'Gaming PC (Non-Linear)'),
+        ('Heating Element (Resistive)', 'Compressor (Inductive)', 'Gaming PC (Non-Linear)'),
         index=0
     )
     
